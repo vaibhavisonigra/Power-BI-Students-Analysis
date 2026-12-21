@@ -210,7 +210,7 @@ Distribution --- donut chart
 
 **GIF preview**
 
-![Academic Overview dashboard GIF]<img width="635" height="361" alt="Screenshot 2026-12-21 212806" src="https://github.com/user-attachments/assets/3f0d663d-dbfd-4d02-afdb-f7fca9c68f36" />
+<img width="635" height="361" alt="Screenshot 2026-12-21 212806" src="https://github.com/user-attachments/assets/3f0d663d-dbfd-4d02-afdb-f7fca9c68f36" />
 
 
 ### 2. Behavior Analysis
@@ -227,7 +227,7 @@ Incidents --- table with behavior-category formatting
 
 **GIF preview**
 
-![Behavior Analysis dashboard GIF]<img width="638" height="358" alt="Screenshot 2026-12-21 212831" src="https://github.com/user-attachments/assets/12395ac4-4fbb-4f5d-808c-a99962560026" />
+<img width="638" height="358" alt="Screenshot 2026-12-21 212831" src="https://github.com/user-attachments/assets/12395ac4-4fbb-4f5d-808c-a99962560026" />
 
 
 ### 3. Student Profile --- Drillthrough
@@ -246,7 +246,7 @@ the profile for a selected student from a source visual.
 
 **GIF preview**
 
-![Student Profile dashboard GIF]<img width="638" height="365" alt="Screenshot 2026-12-21 212850" src="https://github.com/user-attachments/assets/0a098a06-497d-4034-8fc1-e936df7e4e20" />
+<img width="638" height="365" alt="Screenshot 2026-12-21 212850" src="https://github.com/user-attachments/assets/0a098a06-497d-4034-8fc1-e936df7e4e20" />
 
 
 ## 🎛️ Interactivity
